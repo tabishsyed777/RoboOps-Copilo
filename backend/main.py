@@ -156,7 +156,7 @@ def build_model_answer(message: str, robot_id: str, evidence: list[dict]) -> tup
             "status": "pending-review",
             "risk": "Operator review required · simulator only",
         }
-        pending[item["id"]] = item
+        pending_actions[item["id"]] = item
         proposed.append(item)
         return {"created": True, "action_id": item["id"], "status": "pending operator review; no machine command sent"}
 
