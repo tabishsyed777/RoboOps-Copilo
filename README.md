@@ -59,3 +59,51 @@ docker run --rm -p 8000:8000 -e GEMINI_API_KEY="$GEMINI_API_KEY" roboops
 For separate frontend and backend hosts, set `ALLOWED_ORIGINS` on the backend to the exact frontend origin, then set `apiBase` in `config.js` to the backend HTTPS URL and push. Do not place secrets in `config.js`.
 
 The prototype keeps uploaded files on disk and robot state and proposals in memory. A production system needs authentication, durable storage, access controls, audit logging, approved site procedures, and a separately engineered robot gateway. It should never expose robot control directly to an LLM.
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["RoboOps-Copilo"]
+    root --> n0["backend/ (3 files): Backend service"]
+    root --> n1["knowledge/ (3 files): Project file"]
+    root --> n2[".github/ (1 files): GitHub Actions workflows"]
+    root --> n3["app.js: JavaScript module"]
+    root --> n4["config.js: JavaScript module"]
+    root --> n5["index.html: Web application entry page"]
+    root --> ci[".github Workflows (CI)"]
+```
+
+## Project Overview
+
+| Attribute | Details |
+| --- | --- |
+| **Repository** | `RoboOps-Copilo` |
+| **Status** | Active repository |
+| **Files (tracked scope)** | 13 |
+| **Primary Languages** | JavaScript (2), HTML (1), CSS (1), Python (1) |
+| **Tests** | None detected |
+| **CI / Workflows** | GitHub Actions |
+| **License** | Not specified |
+
+## Repository Structure
+
+| Path | Type | Files | Purpose |
+| --- | --- | ---: | --- |
+| `.github/` | Directory | 1 | GitHub Actions workflows and templates |
+| `backend/` | Directory | 3 | Backend service and logic |
+| `knowledge/` | Directory | 3 | Project directory |
+| `.gitignore` | File | 1 | Git ignore rules |
+| `app.js` | File | 1 | JavaScript module |
+| `config.js` | File | 1 | JavaScript module |
+| `index.html` | File | 1 | Web application entry page |
+| `README.md` | File | 1 | Project documentation |
+| `styles.css` | File | 1 | Stylesheet |
+
+## Quick Reference Commands
+
+| Task | Command |
+| --- | --- |
+| **Local preview** | `python3 -m http.server 8000` |
