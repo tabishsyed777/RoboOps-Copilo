@@ -111,3 +111,36 @@ body {font-size:15px;background:radial-gradient(ellipse at 80% 0%,#10334a,transp
  main .robot-card {padding:14px}
  main .robot-data {gap:8px;flex-wrap:wrap}
 }
+
+/* Product introduction and founder contact */
+.welcome {position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(circle at 83% 41%,#25677585,transparent 38%),linear-gradient(110deg,#0b2334,#142f4c)}
+.welcome>div {flex:1;min-width:0}
+.welcome .arm-drawing {width:32%;flex:none;filter:drop-shadow(0 12px 14px #00151a65)}
+.welcome h1 {font-size:clamp(32px,3.7vw,62px)}
+.welcome .welcome-text {max-width:55ch}
+.shift-actions {display:flex;align-items:center;gap:12px;margin-top:24px;flex-wrap:wrap}
+.shift-actions a,.shift-actions .quiet-button {min-height:44px;font:650 14px/1.3 'DM Sans',system-ui;padding:12px 18px;border-radius:10px}
+.shift-actions a {background:#86ecd6;color:#08261f}
+.shift-actions a:hover {background:#bbffed}
+.robot-row .robot-card {box-shadow:inset 0 1px 0 rgb(var(--signal)/.18)}
+.robot-row .robot-type {line-height:1.55}
+.work-guide strong {font-size:17px}
+.work-guide a {padding:22px}
+.panel .message-body {min-width:0;overflow-wrap:anywhere}
+.panel .prompt-chip {padding:10px 14px;line-height:1.45}
+@media(max-width:1050px){.welcome .arm-drawing{width:29%}.welcome .welcome-text{font-size:15px}}
+@media(max-width:760px){.welcome .arm-drawing{display:none}.shift-actions{gap:8px}.shift-actions a,.shift-actions .quiet-button{font-size:13px;padding-inline:12px}.welcome .overline{line-height:1.6}.work-guide a{padding:15px}}
+#founder {
+ --contact-accent: #7debd9;
+ border-radius:20px;
+ background:linear-gradient(110deg, color-mix(in srgb,var(--contact-accent) 7%,transparent),transparent 58%),#101d26;
+ box-shadow:0 18px 55px -36px #14274247;
+}
+#founder .bio-label {color:var(--contact-accent);letter-spacing:.17em}
+#founder .bio-links {min-width:min(100%,300px)}
+#founder .bio-links a {gap:18px;line-height:1.55}
+#founder .bio-links a:hover {color:var(--contact-accent)}
+#founder .project-mail {display:inline-flex;align-items:center;gap:10px;min-height:42px;margin-top:14px;padding:8px 17px;border-radius:50px;font:600 14px/1.45 system-ui;letter-spacing:0;text-decoration:none;background:var(--contact-accent);color:#101d26}
+#founder .project-mail:hover {filter:brightness(1.1);text-decoration:underline;text-underline-offset:3px}
+#founder .project-mail:focus-visible {outline:3px solid var(--contact-accent);outline-offset:4px}
+@media(max-width:610px){#founder .bio-links a{gap:8px}}

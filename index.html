@@ -23,7 +23,20 @@
 
     <main id="home">
       <header class="topbar"><div class="crumb">Automation Lab 01 <span>/</span> <b>Overview</b></div><div class="top-actions"><span class="live-state"><i></i><span id="connection-label">DEMO MODE</span></span><span id="clock">--:--</span><button class="avatar-small" aria-label="User menu">TS</button></div></header>
-      <section class="welcome"><div><p class="overline">ROBOOPS COPILOT <span>·</span> SIMULATED SHIFT</p><h1>Find the cause behind a stopped line.</h1><p class="welcome-text">RoboOps Copilot brings simulated robot status, maintenance documents and suggested actions into one workspace. Start with the machine, check the source and leave the decision with a person.</p></div><button id="refresh-status" class="quiet-button"><span>↻</span> Refresh status</button></section>
+      <section class="welcome"><div><p class="overline">ROBOOPS COPILOT <span>·</span> SIMULATED SHIFT</p><h1>Why did the line stop?</h1><p class="welcome-text">Compare the robot’s status with its maintenance guide. Check the evidence behind a suggested action before deciding what to do next.</p><div class="shift-actions"><a href="#copilot">Open Copilot ↓</a><button id="refresh-status" class="quiet-button"><span>↻</span> Refresh status</button></div></div><svg class="arm-drawing" viewBox="0 0 340 230" fill="none" aria-hidden="true">
+<defs><pattern id="engineering-grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M0 20V0H20" stroke="#95eee7" stroke-opacity=".16"/></pattern>
+<linearGradient id="steel-arm" x2=".6" y2="1"><stop stop-color="#c7fff0"/><stop offset=".45" stop-color="#67c7bd"/><stop offset="1" stop-color="#225b72"/></linearGradient></defs>
+<rect x="5" y="5" width="330" height="220" rx="20" fill="url(#engineering-grid)"/>
+<g stroke="#8ce5d0" stroke-width="1" opacity=".65"><path d="M25 201H314M37 192V170M27 180H47M269 32H291M280 21V43"/><path d="M59 182A116 116 0 0 1 284 159M139 41V212M48 121H300" stroke-dasharray="3 5"/></g>
+<g stroke="#98ebdf" fill="#133947" stroke-width="1.6" stroke-linejoin="round"><path d="M66 200v-10l15-9h69l15 9v10zM88 181l6-42h40l8 42"/>
+<path d="M96 146L69 56Q71 36 88 41L135 138Z" fill="url(#steel-arm)"/>
+<path d="M88 37L227 70L218 95L76 63Z" fill="url(#steel-arm)"/>
+<path d="M91 58L206 83M81 65l26 57" stroke="#154b5f" stroke-width="5"/>
+<path d="M209 93l34 29 18-15-31-31Z" fill="url(#steel-arm)"/>
+<path d="M235 119l24-20 8 10-24 20zM248 126l6 14 11 5m0-33 12 6 2 11" stroke-width="4"/>
+<circle cx="115" cy="140" r="26"/><circle cx="84" cy="52" r="19"/><circle cx="220" cy="81" r="17"/>
+<g fill="#57afad" stroke="#baffed"><circle cx="115" cy="140" r="14"/><circle cx="84" cy="52" r="9"/><circle cx="220" cy="81" r="8"/></g>
+<path d="M251 198v-22h43v22z" stroke-dasharray="3 3"/></g></svg></section>
 
       <section class="robot-row" aria-label="Robot cell status">
         <article class="robot-card featured"><div class="robot-card-top"><span class="robot-symbol arm-symbol"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21h15M6 21v-4h10v4M9 17l-4-7 8-6 4 4-7 5 2 4M16 7l4 3m1-2 1 5-5-1"/></svg></span><span class="status-chip online"><i></i> READY</span></div><p class="robot-type">COLLABORATIVE ARM <span>·</span> CELL A-01</p><h2>Aster-6</h2><div class="robot-data"><span>Mode <b>Idle</b></span><span>Joint temp <b>38°C</b></span><span>Last cycle <b>2m ago</b></span></div><div class="sparkline mint"><svg viewBox="0 0 180 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0 25 C15 23 18 14 30 18 S46 28 58 19 75 10 88 16 104 24 117 15 130 17 143 12 160 15 180 5"/></svg></div></article>
@@ -61,6 +74,7 @@
   <div><span class="bio-label">About the Founder</span>
     <h2 id="founder-name">Tabish Syed</h2>
     <div class="bio-title">AI Agent Architect<br />Founder of RoboOps Copilot</div>
+    <a class="project-mail" href="mailto:tabishsyed05@gmail.com?subject=RoboOps%20Copilot%20enquiry">Discuss a robotics demo <span aria-hidden="true">↗</span></a>
   </div>
   <div class="bio-links">
     <a href="tel:+917875012501"><b>Phone</b><span>+91 78750 12501</span></a>
