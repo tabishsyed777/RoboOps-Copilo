@@ -75,3 +75,39 @@
  #founder {flex-direction:column;width:100%;padding:24px 16px;border-radius:14px}
  #founder .bio-links a {font-size:13px;min-height:44px;gap:10px}
 }
+
+body {font-size:15px;background:radial-gradient(ellipse at 80% 0%,#10334a,transparent 45%),#08131e}
+.welcome {margin:24px 0;padding:clamp(22px,3.4vw,50px);border:1px solid #326070;border-radius:22px;background:radial-gradient(ellipse at 93% 100%,#1a615d88,transparent 60%),linear-gradient(116deg,#102433,#193758)}
+.welcome h1,.lesson h2 {font:750 clamp(27px,3.2vw,46px)/1.12 Manrope,system-ui;letter-spacing:-.045em;margin:14px 0}
+.welcome .welcome-text {max-width:65ch;font-size:16px;color:#d4e7ed;line-height:1.65}
+.welcome .quiet-button {white-space:nowrap;min-height:44px;padding:10px 15px;font-size:13px;color:#cbfff0;background:#092437;border-color:#459a94}
+.welcome .overline,.lesson .overline {font-size:12px;color:#8bf0d6}
+.robot-row,.content-grid,.right-column {gap:20px}
+.robot-row .robot-card {padding:20px}
+.robot-card .robot-type,.panel .overline,.panel-foot,.robot-data,.activity-entry time,.message-meta,.doc-row small,.action-note p,.empty-action small {font-size:12px;line-height:1.5}
+.robot-data b,.prompt-chip,.activity-entry b,.activity-entry p,.doc-row b,.panel-head p,.panel .message-meta b {font-size:13px;line-height:1.45}
+.message-body p,.composer textarea {font-size:15px;line-height:1.65}
+.panel .panel-head h2 {font-size:17px}
+.work-guide {display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:25px 0}
+.work-guide a {display:block;border-radius:14px;padding:18px;border:1px solid #305167;color:#c6d6e4;background:linear-gradient(135deg,#13283a,#0c1b29);font-size:14px;line-height:1.6}
+.work-guide strong {display:block;font-size:16px;color:#7fecd0;margin-bottom:7px}
+.work-guide a:hover,.work-guide a:focus-visible {background:#163549;border-color:#72e3c6}
+.panel {scroll-margin:24px}
+.panel:target {border-color:#65e7c4;box-shadow:0 0 0 3px #65e7c41f}
+.lesson {padding:clamp(22px,3vw,42px);margin-top:26px;border-left:4px solid #70dacf;border-radius:12px;background:linear-gradient(110deg,#123535,#132036)}
+.lesson p:not(.overline) {max-width:80ch;color:#c9dfeb;font-size:16px;line-height:1.65;margin-top:14px}
+@media(min-width:851px){.sidebar .nav-link {font-size:14px}}
+@media(max-width:1050px){.welcome{flex-wrap:wrap;gap:16px}.work-guide{grid-template-columns:1fr;gap:10px}.robot-data{flex-wrap:wrap}}
+@media(max-width:640px){.welcome{margin:16px 0}.robot-row{gap:12px}.work-guide a{padding:15px}.welcome .welcome-text{font-size:15px}.robot-data span{width:auto}}
+@media(prefers-reduced-motion:no-preference){
+ .work-guide a,.robot-card,.panel,.sidebar nav a,button {transition:background-color .24s,border-color .24s,transform .24s,box-shadow .24s}
+ .work-guide a:hover,.robot-card:hover{transform:translateY(-3px)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(min-width:851px) and (max-width:990px){
+ main .content-grid {grid-template-columns:minmax(0,1fr)}
+ main .right-column {grid-template-columns:repeat(2,minmax(0,1fr))}
+ main .robot-row {gap:10px}
+ main .robot-card {padding:14px}
+ main .robot-data {gap:8px;flex-wrap:wrap}
+}
